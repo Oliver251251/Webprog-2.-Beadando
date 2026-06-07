@@ -1,0 +1,26 @@
+.post-box{
+    background:white;
+    border:1px solid #ccc;
+    padding:15px;
+    margin-bottom:20px;
+}
+
+.comment-box{
+    background:white;
+    border:1px solid #ccc;
+    padding:15px;
+    margin-bottom:15px;
+}
+
+.date{
+    color:gray;
+    font-size:0.9rem;
+}
+
+@media(max-width:768px){
+
+    .comment-box .row{
+        row-gap:15px;
+    }
+
+}
